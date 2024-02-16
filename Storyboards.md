@@ -1,2 +1,2 @@
 
-<img width="6795" alt="Project Part 2 - UI storyboard (1)" src="https://github.com/CMPUT301W24T40/Circle/assets/130713847/eda1267d-af11-442f-a388-2bb2209f8c2c">
+![Storyboard](https://github.com/CMPUT301W24T40/Circle/assets/97711078/1f6cfa8d-f070-46e9-a2a3-3b1a25587b3f)
