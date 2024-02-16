@@ -1,9 +1,18 @@
+# UI Mockup Organizer #1
 ![UI Mockups](https://github.com/CMPUT301W24T40/Circle/assets/97711078/5440ebed-bf57-4a91-9f16-d28d4d7d8e43)
 
+
+# UI Mockup Organizer #2
 ![UI Mockups (1)](https://github.com/CMPUT301W24T40/Circle/assets/97711078/32b0bde8-35fa-464b-94f2-d36bdaa03764)
 
+
+# UI Mockup Organizer #3
 ![UI Mockups (2)](https://github.com/CMPUT301W24T40/Circle/assets/97711078/8bcc45b8-abc9-4a8d-9b2d-076faa8c840c)
 
+
+# UI Mockup Attendee #1
 ![UI Mockups (4)](https://github.com/CMPUT301W24T40/Circle/assets/97711078/c720de75-504c-4653-b66c-2c44fffe2900)
 
+
+# UI Mockup Attendee #2
 ![UI Mockups (5)](https://github.com/CMPUT301W24T40/Circle/assets/97711078/2ded669f-2aff-4e94-957d-d7ab7e6ae9f8)
