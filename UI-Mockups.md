@@ -16,3 +16,8 @@
 
 # UI Mockup Attendee #2
 ![UI Mockups (5)](https://github.com/CMPUT301W24T40/Circle/assets/97711078/2ded669f-2aff-4e94-957d-d7ab7e6ae9f8)
+
+# Part 3 UI Mockup
+![UI Mockups](https://github.com/CMPUT301W24T40/Circle/assets/92758747/befdca1a-5044-4892-a384-71182c9c7e7a)
+
+
