@@ -7,3 +7,7 @@
 ### Mar. 12, 2024
 ![image](https://github.com/CMPUT301W24T40/Circle/assets/97711078/af7782d9-fb88-48db-af7b-a86d5de33098)
 
+### Mar. 19, 2024
+![image](https://github.com/CMPUT301W24T40/Circle/assets/97711078/372d79d3-89c8-483b-87f7-d546004fca4a)
+
+
