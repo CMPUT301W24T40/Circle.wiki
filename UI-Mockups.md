@@ -26,6 +26,9 @@
 # Part 4 UI Mockups
 ![image](https://github.com/CMPUT301W24T40/Circle/assets/97711078/a3504b7d-1b88-49d7-a4cd-b89c8f1500ec)
 ![image](https://github.com/CMPUT301W24T40/Circle/assets/97711078/80553790-3767-444a-b7ee-754472f0035c)
+![image](https://github.com/CMPUT301W24T40/Circle/assets/97711078/07770ce6-06c1-41f5-acd3-52b990a28957)
+![image](https://github.com/CMPUT301W24T40/Circle/assets/97711078/0b7173cf-3942-40a4-99ac-61c89ce569e2)
+
 
 
 
