@@ -28,6 +28,10 @@
 ![image](https://github.com/CMPUT301W24T40/Circle/assets/97711078/80553790-3767-444a-b7ee-754472f0035c)
 ![image](https://github.com/CMPUT301W24T40/Circle/assets/97711078/07770ce6-06c1-41f5-acd3-52b990a28957)
 ![image](https://github.com/CMPUT301W24T40/Circle/assets/97711078/0b7173cf-3942-40a4-99ac-61c89ce569e2)
+![image](https://github.com/CMPUT301W24T40/Circle/assets/97711078/95c4425f-4f23-423c-991d-bfeb3876130e)
+![image](https://github.com/CMPUT301W24T40/Circle/assets/97711078/bdb37693-fc3f-447c-80d1-846d6a5de9c2)
+![image](https://github.com/CMPUT301W24T40/Circle/assets/97711078/5647eb7f-902f-4def-a00a-19c0e64da053)
+
 
 
 
