@@ -3,6 +3,6 @@
 
 
 ## Project Part 4
-![Project Part 4 - UML class diagram](https://github.com/CMPUT301W24T40/Circle/assets/97711078/75bb3349-ecad-453c-b11d-e02abd964861)
-### Better zoomable view by clicking the link!
-[Project Part 4 - UML class diagram] - (https://github.com/CMPUT301W24T40/Circle/assets/97711078/ac6c07bd-50ab-4a3a-8ef7-822917f8155c)
+<img width="1227" alt="Screen Shot 2024-04-11 at 5 16 29 PM" src="https://github.com/CMPUT301W24T40/Circle/assets/127341193/00c5d336-eb7b-46c6-8c03-e46de1d22c47">
+To zoom in better:
+https://github.com/CMPUT301W24T40/Circle/assets/127341193/00c5d336-eb7b-46c6-8c03-e46de1d22c47
